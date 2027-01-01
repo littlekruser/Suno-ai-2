@@ -26,7 +26,11 @@ const say = t => { $('load').hidden = false; $('load').style.display = ''; $('ba
 // The engine file is stored in two halves (some hosts limit file size). Join them as they arrive.
 const plain = window.fetch.bind(window);
 window.fetch = (url, opt) => {
-  if (!String(url.url || url).includes('index.wasm')) return plain(url, opt);
+  const name = String(url.url || url);
+  // The game data is stored as text, because some hosts refuse Godot's own file type.
+  if (name.includes('index.pck')) return plain('game-data.json').then(r => { if (!r.ok) throw new Error('game data ' + r.status); return r.json(); })
+    .then(d => new Response(Uint8Array.from(atob(d.pck), c => c.charCodeAt(0)), { status: 200 }));
+  if (!name.includes('index.wasm')) return plain(url, opt);
   const parts = ['engine-a.wasm', 'engine-b.wasm'];
   const body = new ReadableStream({ async start(c) {
     try {
