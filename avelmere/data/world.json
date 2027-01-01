@@ -1,0 +1,250 @@
+{
+ "buildings": [
+  {
+   "door": 3,
+   "h": 6,
+   "icon": "",
+   "name": "Fisher's Cottage",
+   "roof": "thatch",
+   "w": 7,
+   "wall": "log",
+   "x": 453,
+   "y": 489
+  },
+  {
+   "door": 5,
+   "h": 7,
+   "icon": "icon_hall",
+   "name": "Town Hall",
+   "roof": "slate",
+   "w": 11,
+   "wall": "stone",
+   "x": 465,
+   "y": 488
+  },
+  {
+   "door": 4,
+   "h": 6,
+   "icon": "icon_bank",
+   "name": "Bank of Avelmere",
+   "roof": "green",
+   "w": 9,
+   "wall": "stone",
+   "x": 485,
+   "y": 489
+  },
+  {
+   "door": 2,
+   "h": 6,
+   "icon": "",
+   "name": "Weaver's House",
+   "roof": "red",
+   "w": 7,
+   "wall": "timber",
+   "x": 498,
+   "y": 489
+  },
+  {
+   "door": 5,
+   "h": 6,
+   "icon": "icon_smith",
+   "name": "Smithy",
+   "roof": "slate",
+   "w": 8,
+   "wall": "stone",
+   "x": 457,
+   "y": 499
+  },
+  {
+   "door": 3,
+   "h": 6,
+   "icon": "icon_store",
+   "name": "General Store",
+   "roof": "green",
+   "w": 7,
+   "wall": "timber",
+   "x": 466,
+   "y": 499
+  },
+  {
+   "door": 5,
+   "h": 6,
+   "icon": "icon_inn",
+   "name": "The Gilded Heron Inn",
+   "roof": "red",
+   "w": 11,
+   "wall": "timber",
+   "x": 488,
+   "y": 499
+  },
+  {
+   "door": 3,
+   "h": 6,
+   "icon": "icon_bow",
+   "name": "Fletcher",
+   "roof": "thatch",
+   "w": 7,
+   "wall": "log",
+   "x": 500,
+   "y": 499
+  },
+  {
+   "door": 3,
+   "h": 6,
+   "icon": "icon_hide",
+   "name": "Tanner",
+   "roof": "slate",
+   "w": 7,
+   "wall": "log",
+   "x": 456,
+   "y": 511
+  },
+  {
+   "door": 3,
+   "h": 6,
+   "icon": "",
+   "name": "Miller's House",
+   "roof": "thatch",
+   "w": 7,
+   "wall": "timber",
+   "x": 466,
+   "y": 511
+  },
+  {
+   "door": 3,
+   "h": 6,
+   "icon": "icon_herb",
+   "name": "Herbalist",
+   "roof": "green",
+   "w": 7,
+   "wall": "timber",
+   "x": 488,
+   "y": 511
+  },
+  {
+   "door": 4,
+   "h": 6,
+   "icon": "icon_horse",
+   "name": "Stables",
+   "roof": "red",
+   "w": 10,
+   "wall": "log",
+   "x": 497,
+   "y": 511
+  },
+  {
+   "door": 3,
+   "h": 6,
+   "icon": "",
+   "name": "Farmhouse",
+   "roof": "thatch",
+   "w": 8,
+   "wall": "log",
+   "x": 488,
+   "y": 524
+  }
+ ],
+ "places": [
+  {
+   "name": "Avelmere",
+   "town": true,
+   "x": 480,
+   "y": 505
+  },
+  {
+   "name": "Merewater",
+   "water": true,
+   "x": 452.0,
+   "y": 428.0
+  },
+  {
+   "name": "Silverglade",
+   "x": 185,
+   "y": 395
+  },
+  {
+   "name": "Deepdelve Mine",
+   "x": 645,
+   "y": 300
+  },
+  {
+   "name": "Frosthold Ruins",
+   "x": 325,
+   "y": 120
+  },
+  {
+   "name": "The Brass Ruins",
+   "x": 868,
+   "y": 556
+  },
+  {
+   "name": "Gloomfen Camp",
+   "x": 240,
+   "y": 775
+  },
+  {
+   "name": "Sunwell Oasis",
+   "x": 715,
+   "y": 790
+  },
+  {
+   "name": "Northwatch Camp",
+   "x": 600,
+   "y": 125
+  },
+  {
+   "name": "Southport Pier",
+   "x": 905,
+   "y": 830
+  }
+ ],
+ "seed": 4207,
+ "signs": [
+  {
+   "text": "AVELMERE\nFounded on the lake. All peaceful folk welcome.",
+   "x": 482,
+   "y": 510
+  },
+  {
+   "text": "EAST: the forest road, then the Ashlands. Travel armed.\nNORTH-EAST: the mountain pass, Deepdelve Mine and the frozen coast.",
+   "x": 513,
+   "y": 510
+  },
+  {
+   "text": "WEST: the river bridge and the Elf Forest.\nSOUTH-WEST: Gloomfen swamp. Mind your boots.",
+   "x": 448,
+   "y": 510
+  },
+  {
+   "text": "SOUTH: the desert road, Sunwell Oasis and Southport.",
+   "x": 483,
+   "y": 534
+  },
+  {
+   "text": "SILVERGLADE\nThe stones were singing before the first elf heard them.",
+   "x": 192,
+   "y": 399
+  },
+  {
+   "text": "DEEPDELVE MINE\nClosed until the picks are mended.",
+   "x": 643,
+   "y": 303
+  },
+  {
+   "text": "Do not wake the gears.",
+   "x": 860,
+   "y": 561
+  }
+ ],
+ "spawn": [
+  480,
+  510
+ ],
+ "town": {
+  "h": 50,
+  "name": "Avelmere",
+  "w": 68,
+  "x": 446,
+  "y": 483
+ }
+}
